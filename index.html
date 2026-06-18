@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthikeyan Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Portfolio</h2>
+         
+        <ul id="navlinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="themeBtn">🌙</button>
+            <button id="menuToggle" aria-label="Toggle navigation">☰</button>
+        </div>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Karthikeyan</span></h1>
+        <h3>Frontend Developer</h3>
+        <p>Building modern and responsive websites.</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+        <img src="./images/photo.png" alt="Profile">
+        <div>
+            <p>
+                I am an Electronics and Communication Engineering graduate.
+                Passionate about Frontend Development, JavaScript,
+                React and Web Technologies.
+            </p>
+            <p>
+                Currently learning advanced frontend development and building projects.
+            </p>
+        </div>
+    </div>
+   
+</section>
+<hr><hr>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><div class="progress html"></div></div>
+    </div>
+    <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><div class="progress css"></div></div>
+    </div>
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><div class="progress js"></div></div>
+    </div>
+</section>
+<hr><hr>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+        <div class="card">
+          <img src="./images/weather.jpg" style="border-radius: 5px; width: 100%;">
+            <h3>Weather App</h3>
+            <p>Weather forecasting application using API.</p>
+        </div>
+        <div class="card">
+           <img src="./images/quiz.png" style="border-radius: 5px;width: 100%;">
+            <h3>Quiz App</h3>
+            <p>Interactive quiz application using JavaScript.</p>
+        </div>
+        <div class="card">
+           <img src="./images/nostra.jpg" style="border-radius: 5px;width: 100%;">
+            <h3>Nostra Store</h3>
+            <p>Responsive e-commerce website.</p>
+        </div>
+    </div>
+</section>
+<hr><hr>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Karthikeyan | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
